@@ -1,0 +1,9 @@
+Time resolution is 1 ps
+Time	A	B	Product	Cout
+                  10	0000	0000	0000000	0
+                  20	0001	0011	0000011	0
+                  30	0011	0011	0001001	0
+                  40	1010	0101	0110010	0
+                  50	1010	1100	1111000	0
+                  60	1111	1111	1100001	1
+$stop called at time : 60 ns : File "C:/Users/htara/OneDrive/Desktop/VIVA/wallencetree4bit/wallencetree4bit.srcs/sim_1/new/tb.v" Line 46

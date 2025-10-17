@@ -1,0 +1,14 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sim_1/new/tb.v,1730197607,verilog,,,,testbench_eightbitvedic,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/2bit_vedic.v,1729942226,verilog,,C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/addfourbit.v,,twobit_vedic,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/addfourbit.v,1729886146,verilog,,C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/eightadder.v,,addfourbit,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/eightadder.v,1729936103,verilog,,C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/eightbitvedic.v,,eightadder,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/eightbitvedic.v,1729938899,verilog,,C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/fourbitvedic.v,,eightbitvedic,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/fourbitvedic.v,1729943003,verilog,,C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/halfadder.v,,fourbitvedic,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/halfadder.v,1729874537,verilog,,C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/sixbitadder.v,,halfadder,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/sixbitadder.v,1729886144,verilog,,C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/twelveadder.v,,sixbitadder,,,,,,,,
+C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sources_1/new/twelveadder.v,1729936100,verilog,,C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sim_1/new/tb.v,,twelveadder,,,,,,,,

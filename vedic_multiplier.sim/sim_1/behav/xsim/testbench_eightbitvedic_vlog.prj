@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../vedic_multiplier.srcs/sources_1/new/2bit_vedic.v" \
+"../../../../vedic_multiplier.srcs/sources_1/new/addfourbit.v" \
+"../../../../vedic_multiplier.srcs/sources_1/new/eightadder.v" \
+"../../../../vedic_multiplier.srcs/sources_1/new/eightbitvedic.v" \
+"../../../../vedic_multiplier.srcs/sources_1/new/fourbitvedic.v" \
+"../../../../vedic_multiplier.srcs/sources_1/new/halfadder.v" \
+"../../../../vedic_multiplier.srcs/sources_1/new/sixbitadder.v" \
+"../../../../vedic_multiplier.srcs/sources_1/new/twelveadder.v" \
+"../../../../vedic_multiplier.srcs/sim_1/new/tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

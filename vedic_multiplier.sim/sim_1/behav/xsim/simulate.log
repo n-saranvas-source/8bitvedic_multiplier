@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+Test Case 1: a=  1, b=  1, s=    1
+Test Case 2: a=  2, b=  3, s=    6
+Test Case 3: a= 18, b= 13, s=  234
+Test Case 4: a=240, b= 15, s= 3600
+Test Case 5: a=255, b=255, s=65025
+$stop called at time : 50 ns : File "C:/Users/htara/OneDrive/Desktop/VIVA/vedic_multiplier/vedic_multiplier.srcs/sim_1/new/tb.v" Line 45

@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/htara/OneDrive/Desktop/VIVA/waterflow/waterflow.srcs/sources_1/new/waterflow.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module waterflow
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/htara/OneDrive/Desktop/VIVA/waterflow/waterflow.srcs/sim_1/new/waterflowtb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module waterflow_tb

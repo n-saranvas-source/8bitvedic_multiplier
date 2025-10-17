@@ -1,0 +1,7 @@
+Running: xsim.dir/waterflow_behav/xsimk.exe -simmode gui -wdb waterflow_behav.wdb -simrunnum 0 -socket 51293
+Design successfully loaded
+Design Loading Memory Usage: 8044 KB (Peak: 8044 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 8548 KB (Peak: 8548 KB)
+Simulation CPU Usage: 31 ms

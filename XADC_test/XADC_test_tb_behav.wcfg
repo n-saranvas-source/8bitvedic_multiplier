@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="XADC_test_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="XADC_test_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="512.557076260 ms"></ZoomStartTime>
+      <ZoomEndTime time="629.980080749 ms"></ZoomEndTime>
+      <Cursor1Time time="592.629312169 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="139"></NameColumnWidth>
+      <ValueColumnWidth column_width="116"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="26" />
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/daddr_in" type="array">
+      <obj_property name="ElementShortName">daddr_in[6:0]</obj_property>
+      <obj_property name="ObjectShortName">daddr_in[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/dclk_in" type="logic">
+      <obj_property name="ElementShortName">dclk_in</obj_property>
+      <obj_property name="ObjectShortName">dclk_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/den_in" type="logic">
+      <obj_property name="ElementShortName">den_in</obj_property>
+      <obj_property name="ObjectShortName">den_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/di_in" type="array">
+      <obj_property name="ElementShortName">di_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">di_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/dwe_in" type="logic">
+      <obj_property name="ElementShortName">dwe_in</obj_property>
+      <obj_property name="ObjectShortName">dwe_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/reset_in" type="logic">
+      <obj_property name="ElementShortName">reset_in</obj_property>
+      <obj_property name="ObjectShortName">reset_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/vp_in" type="logic">
+      <obj_property name="ElementShortName">vp_in</obj_property>
+      <obj_property name="ObjectShortName">vp_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/vn_in" type="logic">
+      <obj_property name="ElementShortName">vn_in</obj_property>
+      <obj_property name="ObjectShortName">vn_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/busy_out" type="logic">
+      <obj_property name="ElementShortName">busy_out</obj_property>
+      <obj_property name="ObjectShortName">busy_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/channel_out" type="array">
+      <obj_property name="ElementShortName">channel_out[4:0]</obj_property>
+      <obj_property name="ObjectShortName">channel_out[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/do_out" type="array">
+      <obj_property name="ElementShortName">do_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">do_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/drdy_out" type="logic">
+      <obj_property name="ElementShortName">drdy_out</obj_property>
+      <obj_property name="ObjectShortName">drdy_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/eoc_out" type="logic">
+      <obj_property name="ElementShortName">eoc_out</obj_property>
+      <obj_property name="ObjectShortName">eoc_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/eos_out" type="logic">
+      <obj_property name="ElementShortName">eos_out</obj_property>
+      <obj_property name="ObjectShortName">eos_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/ot_out" type="logic">
+      <obj_property name="ElementShortName">ot_out</obj_property>
+      <obj_property name="ObjectShortName">ot_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/vccddro_alarm_out" type="logic">
+      <obj_property name="ElementShortName">vccddro_alarm_out</obj_property>
+      <obj_property name="ObjectShortName">vccddro_alarm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/vccpaux_alarm_out" type="logic">
+      <obj_property name="ElementShortName">vccpaux_alarm_out</obj_property>
+      <obj_property name="ObjectShortName">vccpaux_alarm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/vccpint_alarm_out" type="logic">
+      <obj_property name="ElementShortName">vccpint_alarm_out</obj_property>
+      <obj_property name="ObjectShortName">vccpint_alarm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/vccaux_alarm_out" type="logic">
+      <obj_property name="ElementShortName">vccaux_alarm_out</obj_property>
+      <obj_property name="ObjectShortName">vccaux_alarm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/vccint_alarm_out" type="logic">
+      <obj_property name="ElementShortName">vccint_alarm_out</obj_property>
+      <obj_property name="ObjectShortName">vccint_alarm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/user_temp_alarm_out" type="logic">
+      <obj_property name="ElementShortName">user_temp_alarm_out</obj_property>
+      <obj_property name="ObjectShortName">user_temp_alarm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/alarm_out" type="logic">
+      <obj_property name="ElementShortName">alarm_out</obj_property>
+      <obj_property name="ObjectShortName">alarm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/GND_BIT" type="logic">
+      <obj_property name="ElementShortName">GND_BIT</obj_property>
+      <obj_property name="ObjectShortName">GND_BIT</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/aux_channel_p" type="array">
+      <obj_property name="ElementShortName">aux_channel_p[15:0]</obj_property>
+      <obj_property name="ObjectShortName">aux_channel_p[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/aux_channel_n" type="array">
+      <obj_property name="ElementShortName">aux_channel_n[15:0]</obj_property>
+      <obj_property name="ObjectShortName">aux_channel_n[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/XADC_test_tb/DUT/XADC_inst/alm_int" type="array">
+      <obj_property name="ElementShortName">alm_int[7:0]</obj_property>
+      <obj_property name="ObjectShortName">alm_int[7:0]</obj_property>
+   </wvobject>
+</wave_config>
